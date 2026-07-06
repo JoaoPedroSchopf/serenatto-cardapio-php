@@ -1,0 +1,9 @@
+# Dependências do Composer
+/vendor
+
+# Variáveis de ambiente (credenciais do banco)
+.env
+
+# Fotos de produto (enviadas pelo sistema, não versionadas)
+img/produtos/*
+!img/produtos/.gitkeep
